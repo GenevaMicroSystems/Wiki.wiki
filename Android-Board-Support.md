@@ -39,6 +39,7 @@ Connect the device via USB and use adb to remount the file-system read/write
 # Copy the file across and flush the file-system
   
 `adb push bootanimation.zip /system/media/bootanimation.zip;`
+
 `adb shell sync;`
 
 Reboot the board
