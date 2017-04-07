@@ -42,7 +42,7 @@ To write the splash image to your Geneva Android uSD card use
 
 `$ sudo dd if=logo.bmp of=/dev/sdX bs=1 seek=1048576 skip=54`
 
-Where logo.bmp is your splash image and /dev/sdX is the device name of your uSD card. This can be retrieved after inserting the uSD card with `dmesg | grep sd`. **Make sure you don't overwrite your development box file-system!**
+Where `logo.bmp` is your splash image and `/dev/sdX` is the device name of your uSD card. This can be retrieved after inserting the uSD card with `dmesg | grep sd`. **Make sure you don't overwrite your development box file-system!**
 
 # Changing the Android boot animation
 
