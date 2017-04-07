@@ -26,11 +26,35 @@ To ensure display stays on go to Settings->Developer Settings and select Stay Aw
 
 TBD - This can be achieved by running an app full-screen but it would be useful to know how to disable this in the build
 
+# Changing the U-Boot splash screen
+
+The splash screen needs to be in an 800x480x32 bit BMP format.
+
+Not all graphics editing tools support saving in 32-bit format but this tool converts PNG format to 32-bit BMP
+
+https://pngtobmp32.codeplex.com/
+
+Note that the image needs to be flipped vertically, but not horizontally.
+
+The image currently needs to be smaller than circa 15MB or it will overwrite the following partition on the uSD card. We have been using images around the 8MB mark with success.
+
+To write the splash image to your Geneva Android uSD card use
+
+`$ sudo dd if=logo.bmp of=/dev/sdX bs=1 seek=1048576 skip=54`
+
+Where logo.bmp is your splash image and /dev/sdX is the device name of your uSD card. This can be retrieved after inserting the uSD card with `dmesg | grep sd`. **Make sure you don't overwrite your development box file-system!**
+
 # Changing the Android boot animation
 
 Use this walkthrough to prepare a bootanimation.zip file with the appropriate format
 
 https://community.nxp.com/docs/DOC-330208
+
+There is a useful online tool to convert GIF animations to PNG frames here
+
+https://ezgif.com/split
+
+NB. There are also other EzGIF online tools there to generate and modify animations
 
 Connect to the device via USB and use `adb` to remount the file-system read/write
   
