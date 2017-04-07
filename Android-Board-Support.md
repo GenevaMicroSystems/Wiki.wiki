@@ -1,3 +1,11 @@
+# Reading and Writing firmware images to uSD card
+
+There are a variety of tools out there to perform this task.
+
+We recommend using Disk Imager which (de)compresses images on the fly and thus can save significant disk space and reduce file transfer times.
+
+https://github.com/DynamicDevices/DiskImager
+
 # Eliminating delay when booting without ethernet cable attached
 
 Break into the u-boot boot and change the default kernel boot arguments like so,
