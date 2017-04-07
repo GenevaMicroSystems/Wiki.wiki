@@ -32,11 +32,11 @@ Use this walkthrough to prepare a bootanimation.zip file with the appropriate fo
 
 https://community.nxp.com/docs/DOC-330208
 
-Connect the device via USB and use adb to remount the file-system read/write
+Connect to the device via USB and use `adb` to remount the file-system read/write
   
 `adb shell mount -o rw,remount /system;`
 
-# Copy the file across and flush the file-system
+Next copy the file across and flush the file-system
   
 `adb push bootanimation.zip /system/media/bootanimation.zip;`
 
