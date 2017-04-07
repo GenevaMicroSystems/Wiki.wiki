@@ -15,7 +15,9 @@ Break into the u-boot boot and change the default kernel boot arguments like so,
 - enter the following
 
 `=> setenv bootargs 'console=ttymxc0,115200 init=/init video=mxcfb0:dev=lcd,SEIKO-WVGA,if=RGB666,bpp=24 video=mxcfb1:off video=mxcfb2:off video=mxcfb3:off vmalloc=256M androidboot.console=ttymxc0 consoleblank=0 androidboot.hardware=freescale cma=384M ip=none'`
+
 `=> saveenv`
+
 `=> reset`
 
 This will add 'ip=none' to the kernel boot arguments which will prevent the kernel delaying whilst it waits for DHCP to obtain an IP address.
