@@ -16,7 +16,7 @@ On Linux hosts a static IP can be set to enable connectivity
 
 Edit /etc/wpa_supplicant.conf to add a network definition
 
-`network={`
-    `ssid="MYSSID"`
-    `psk="passphrase"`
-`}`
+`network={
+    ssid="MYSSID"
+    psk="passphrase"
+}`
